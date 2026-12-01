@@ -47,14 +47,6 @@
                 "TargetName": "EastScarp_DeepMountains",
                 "AreaId": "Pond"
             }
-        },
-        {
-            "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/pond.json",
-            "LocalTokens": {
-                "TargetName": "EastScarp_MeadowFarm",
-                "AreaId": "<null>"
-            }
         }
     ]
 }

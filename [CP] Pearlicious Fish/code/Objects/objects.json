@@ -9,7 +9,7 @@
                     "DisplayName": "{{i18n:{{ModId}}_MolluskMeat.displayname}}",
                     "Description": "{{i18n:{{ModId}}_MolluskMeat.description}}",
                     "Type": "Basic",
-                    "Category": 0,
+                    "Category": -4,
                     "Price": 30,
                     "Texture": "Mods/{{ModId}}/Objects/ObjectSprite",
                     "SpriteIndex": 7,
