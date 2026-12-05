@@ -2,42 +2,10 @@
     "Changes": [
         {
             "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/mountain.json",
-            "LocalTokens": {
-                "TargetName": "8BitAlien.Lilybrook_Lilybrook",
-                "AreaId": "UpperRiver"
-            }
-        },
-        {
-            "Action": "Include",
             "FromFile": "code/LocalTokens/Fish/river.json",
             "LocalTokens": {
                 "TargetName": "8BitAlien.Lilybrook_Lilybrook",
-                "AreaId": "LowerRiver"
-            }
-        },
-        {
-            "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/pond.json",
-            "LocalTokens": {
-                "TargetName": "8BitAlien.Lilybrook_Lilybrook",
-                "AreaId": "Pond1"
-            }
-        },
-        {
-            "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/pond.json",
-            "LocalTokens": {
-                "TargetName": "8BitAlien.Lilybrook_Lilybrook",
-                "AreaId": "Pond2"
-            }
-        },
-        {
-            "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/pond.json",
-            "LocalTokens": {
-                "TargetName": "8BitAlien.Lilybrook_Lilybrook",
-                "AreaId": "Pond3"
+                "AreaId": "<null>"
             }
         },
         {
@@ -50,7 +18,7 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/mountain.json",
+            "FromFile": "code/LocalTokens/Fish/river.json",
             "LocalTokens": {
                 "TargetName": "8BitAlien.Lilybrook_LilybrookGrove",
                 "AreaId": "<null>"
@@ -58,7 +26,7 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/LocalTokens/Fish/pond.json",
+            "FromFile": "code/LocalTokens/Fish/river.json",
             "LocalTokens": {
                 "TargetName": "8BitAlien.Lilybrook_Zoo",
                 "AreaId": "<null>"
