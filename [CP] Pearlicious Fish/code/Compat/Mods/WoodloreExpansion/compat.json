@@ -1,0 +1,12 @@
+{
+    "Changes": [
+        {
+            "Action": "Include",
+            "FromFile": "code/LocalTokens/Fish/pond.json",
+            "LocalTokens": {
+                "TargetName": "Custom_NorthEastForest",
+                "AreaId": "<null>"
+            }
+        }
+    ]
+} 

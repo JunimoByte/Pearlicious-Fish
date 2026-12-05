@@ -76,6 +76,34 @@
             "When": {
                 "HasMod": "Rexstrife20.MineralTownCP"
             }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/WoodloreExpansion/compat.json",
+            "When": {
+                "HasMod": "LatteHoln.WoodloreExpansion"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/HiddenPlace/compat.json",
+            "When": {
+                "HasMod": "AlyaHP.HiddenPlace"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/PineVillage/compat.json",
+            "When": {
+                "HasMod": "Jackie.PineVillage"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/Lilybrook/compat.json",
+            "When": {
+                "HasMod": "8BitAlien.Lilybrook"
+            }
         }
     ]
 }

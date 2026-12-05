@@ -1,0 +1,20 @@
+{
+    "Changes": [
+        {
+            "Action": "Include",
+            "FromFile": "code/LocalTokens/Fish/pond.json",
+            "LocalTokens": {
+                "TargetName": "AlyaHP_HiddenPlace",
+                "AreaId": "AlyaHP_SapphyPond"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/LocalTokens/Fish/pond.json",
+            "LocalTokens": {
+                "TargetName": "AlyaHP_HiddenPlace",
+                "AreaId": "<null>"
+            }
+        }
+    ]
+}
