@@ -104,6 +104,20 @@
             "When": {
                 "HasMod": "8BitAlien.Lilybrook"
             }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/LavenderValley/compat.json",
+            "When": {
+                "HasMod": "Lavender.LV"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/Compat/Mods/SVBO/compat.json",
+            "When": {
+                "HasMod": "Theoddon.BalanceOverhaul"
+            }
         }
     ]
 }

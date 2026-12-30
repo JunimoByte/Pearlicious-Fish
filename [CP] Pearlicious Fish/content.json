@@ -5,12 +5,32 @@
             "AllowValues": "Default, Relaxed, Hardcore",
             "Default": "Default"
         },
+        "Fish Prices": {
+            "AllowValues": "Default, Generous, Reduced, Hardcore",
+            "Default": "Default"
+        },
+        "Protected Edibility": {
+            "AllowValues": "Default, Enabled",
+            "Default": "Default"
+        },
         "Quests": {
             "AllowValues": "Default, Reduced, Minimal",
             "Default": "Default"
         },
+        "Mail": {
+            "AllowValues": "Default, Reduced",
+            "Default": "Default"
+        },
+        "Gift Tastes": {
+            "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
         "Perfection": {
             "AllowValues": "Default, Disabled",
+            "Default": "Default"
+        },
+        "Shop Stock": {
+            "AllowValues": "Default, Furniture Only, Fish Shop Only, Disabled",
             "Default": "Default"
         }
     },
@@ -69,7 +89,10 @@
         },
         {
             "Action": "Include",
-            "FromFile": "code/NPCs/gifts.json"
+            "FromFile": "code/NPCs/gifts.json",
+            "When": {
+                "Gift Tastes": "Default"
+            }
         },
         {
             "Action": "Include",

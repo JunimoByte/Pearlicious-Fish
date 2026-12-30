@@ -20,7 +20,9 @@
                 "{{ModId}}_QuestClintPeacockPearlLetter": "{{i18n:{{ModId}}_QuestClintPeacockPearlLetter}}",
                 "{{ModId}}_QuestClintPeacockPearlThankYouLetter": "{{i18n:{{ModId}}_QuestClintPeacockPearlThankYouLetter}}",
                 "{{ModId}}_WillySeasonalFishLetter": "{{i18n:{{ModId}}_WillySeasonalFishLetter}}",
-                "{{ModId}}_WillyPearlLoreLetter": "{{i18n:{{ModId}}_WillyPearlLoreLetter}}"
+                "{{ModId}}_WillyPearlLoreLetter": "{{i18n:{{ModId}}_WillyPearlLoreLetter}}",
+                "{{ModId}}_WillyCalartFishLetter": "{{i18n:{{ModId}}_WillyCalartFishLetter}}",
+                "{{ModId}}_WillyOrangeFruitballoonLetter": "{{i18n:{{ModId}}_WillyOrangeFruitballoonLetter}}"
             }
         }
     ]

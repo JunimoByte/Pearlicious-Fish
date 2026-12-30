@@ -3,6 +3,9 @@
         {
             "Action": "EditData",
             "Target": "Data/Shops",
+            "When": {
+                "Shop Stock": "Default, Furniture Only"
+            },
             "TargetField": [
                 "Carpenter",
                 "Items"
@@ -252,6 +255,9 @@
         {
             "Action": "EditData",
             "Target": "Data/Shops",
+            "When": {
+                "Shop Stock": "Default, Fish Shop Only"
+            },
             "TargetField": [
                 "FishShop",
                 "Items"
@@ -261,14 +267,16 @@
                     "Id": "{{ModId}}_FishShop_PriedClam",
                     "ItemId": "(O){{ModId}}_PriedClam",
                     "Price": 300,
-                    "MaxStack": 1,
+                    "AvailableStock": 1,
+                    "AvailableStockLimit": "Player",
                     "Condition": "SEASON Spring Summer, WEATHER Here GreenRain Storm Rain, PLAYER_BASE_FISHING_LEVEL Current 5"
                 },
                 "{{ModId}}_FishShop_PriedOyster": {
                     "Id": "{{ModId}}_FishShop_PriedOyster",
                     "ItemId": "(O){{ModId}}_PriedOyster",
                     "Price": 350,
-                    "MaxStack": 1,
+                    "AvailableStock": 1,
+                    "AvailableStockLimit": "Player",
                     "Condition": "SEASON Spring Summer, WEATHER Here GreenRain Storm Rain, PLAYER_BASE_FISHING_LEVEL Current 5"
                 },
                 "{{ModId}}_FishShop_ArapaimaPlaque": {
@@ -278,6 +286,30 @@
                     "TradeItemAmount": 1,
                     "Price": 2500,
                     "Condition": "PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_Arapaima, PLAYER_BASE_FISHING_LEVEL Current 10"
+                },
+                "{{ModId}}_FishShop_ChallengeBait": {
+                    "Id": "{{ModId}}_FishShop_ChallengeBait",
+                    "ItemId": "(O)ChallengeBait",
+                    "Price": 200,
+                    "AvailableStock": 5,
+                    "AvailableStockLimit": "Player",
+                    "Condition": "ANY \"PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_Arapaima\" \"PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_GoliathTiger\", WEATHER Here GreenRain Storm Rain"
+                },
+                "{{ModId}}_FishShop_CuriosityLure": {
+                    "Id": "{{ModId}}_FishShop_CuriosityLure",
+                    "ItemId": "(O)856",
+                    "Price": 5000,
+                    "AvailableStock": 1,
+                    "AvailableStockLimit": "Player",
+                    "Condition": "ANY \"PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_Arapaima\" \"PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_GoliathTiger\", WEATHER Here GreenRain Storm Rain, SYNCED_RANDOM day {{ModId}}_WillyCuriosityLure 0.15"
+                },
+                "{{ModId}}_FishShop_MinersTreat": {
+                    "Id": "{{ModId}}_FishShop_MinersTreat",
+                    "ItemId": "(O)243",
+                    "Price": 2000,
+                    "AvailableStock": 1,
+                    "AvailableStockLimit": "Player",
+                    "Condition": "PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_WidemouthBlindcat, PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_CaveAngelfish, PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_DryboneDace, SYNCED_RANDOM day {{ModId}}_WillyMinersTreat 0.25"
                 }
             }
         }

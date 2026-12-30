@@ -173,6 +173,216 @@
                     "ExcludeFromShippingCollection": true
                 }
             }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "Fish Prices": "Generous"
+            },
+            "Fields": {
+                "{{ModId}}_CutthroatTrout": {
+                    "Price": 95
+                },
+                "{{ModId}}_KoiCarp": {
+                    "Price": 100
+                },
+                "{{ModId}}_Musky": {
+                    "Price": 105
+                },
+                "{{ModId}}_WidemouthBlindcat": {
+                    "Price": 1250
+                },
+                "{{ModId}}_RedBetta": {
+                    "Price": 95
+                },
+                "{{ModId}}_BlueBetta": {
+                    "Price": 95
+                },
+                "{{ModId}}_Snakehead": {
+                    "Price": 115
+                },
+                "{{ModId}}_PeacockBass": {
+                    "Price": 140
+                },
+                "{{ModId}}_BlackBuffalo": {
+                    "Price": 100
+                },
+                "{{ModId}}_Arapaima": {
+                    "Price": 815
+                },
+                "{{ModId}}_ButterflyKoi": {
+                    "Price": 105
+                },
+                "{{ModId}}_HillstreamLoach": {
+                    "Price": 120
+                },
+                "{{ModId}}_GoliathTiger": {
+                    "Price": 565
+                },
+                "{{ModId}}_CaveAngelfish": {
+                    "Price": 345
+                },
+                "{{ModId}}_Paddlefish": {
+                    "Price": 500
+                },
+                "{{ModId}}_DryboneDace": {
+                    "Price": 375
+                },
+                "{{ModId}}_CalartFish": {
+                    "Price": 1065
+                },
+                "{{ModId}}_OrangeFruitballoon": {
+                    "Price": 1065
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "Fish Prices": "Reduced"
+            },
+            "Fields": {
+                "{{ModId}}_CutthroatTrout": {
+                    "Price": 55
+                },
+                "{{ModId}}_KoiCarp": {
+                    "Price": 60
+                },
+                "{{ModId}}_Musky": {
+                    "Price": 65
+                },
+                "{{ModId}}_WidemouthBlindcat": {
+                    "Price": 600
+                },
+                "{{ModId}}_RedBetta": {
+                    "Price": 55
+                },
+                "{{ModId}}_BlueBetta": {
+                    "Price": 55
+                },
+                "{{ModId}}_Snakehead": {
+                    "Price": 70
+                },
+                "{{ModId}}_PeacockBass": {
+                    "Price": 85
+                },
+                "{{ModId}}_BlackBuffalo": {
+                    "Price": 60
+                },
+                "{{ModId}}_Arapaima": {
+                    "Price": 400
+                },
+                "{{ModId}}_ButterflyKoi": {
+                    "Price": 65
+                },
+                "{{ModId}}_HillstreamLoach": {
+                    "Price": 70
+                },
+                "{{ModId}}_GoliathTiger": {
+                    "Price": 280
+                },
+                "{{ModId}}_CaveAngelfish": {
+                    "Price": 205
+                },
+                "{{ModId}}_Paddlefish": {
+                    "Price": 250
+                },
+                "{{ModId}}_DryboneDace": {
+                    "Price": 225
+                },
+                "{{ModId}}_CalartFish": {
+                    "Price": 550
+                },
+                "{{ModId}}_OrangeFruitballoon": {
+                    "Price": 550
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "Fish Prices": "Hardcore"
+            },
+            "Fields": {
+                "{{ModId}}_CutthroatTrout": {
+                    "Price": 30
+                },
+                "{{ModId}}_KoiCarp": {
+                    "Price": 30
+                },
+                "{{ModId}}_Musky": {
+                    "Price": 35
+                },
+                "{{ModId}}_WidemouthBlindcat": {
+                    "Price": 300
+                },
+                "{{ModId}}_RedBetta": {
+                    "Price": 30
+                },
+                "{{ModId}}_BlueBetta": {
+                    "Price": 30
+                },
+                "{{ModId}}_Snakehead": {
+                    "Price": 35
+                },
+                "{{ModId}}_PeacockBass": {
+                    "Price": 45
+                },
+                "{{ModId}}_BlackBuffalo": {
+                    "Price": 30
+                },
+                "{{ModId}}_Arapaima": {
+                    "Price": 200
+                },
+                "{{ModId}}_ButterflyKoi": {
+                    "Price": 35
+                },
+                "{{ModId}}_HillstreamLoach": {
+                    "Price": 35
+                },
+                "{{ModId}}_GoliathTiger": {
+                    "Price": 140
+                },
+                "{{ModId}}_CaveAngelfish": {
+                    "Price": 105
+                },
+                "{{ModId}}_Paddlefish": {
+                    "Price": 125
+                },
+                "{{ModId}}_DryboneDace": {
+                    "Price": 115
+                },
+                "{{ModId}}_CalartFish": {
+                    "Price": 275
+                },
+                "{{ModId}}_OrangeFruitballoon": {
+                    "Price": 275
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "Protected Edibility": "Enabled"
+            },
+            "Fields": {
+                "{{ModId}}_KoiCarp": {
+                    "Edibility": -300
+                },
+                "{{ModId}}_ButterflyKoi": {
+                    "Edibility": -300
+                },
+                "{{ModId}}_RedBetta": {
+                    "Edibility": -300
+                },
+                "{{ModId}}_BlueBetta": {
+                    "Edibility": -300
+                }
+            }
         }
     ]
 }

@@ -1,7 +1,7 @@
 {
   "Name": "Pearlicious Fish",
   "Author": "LucyTheDove",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Description": "Adds fish to the mountains, rivers, and caves of Stardew Valley.",
   "UniqueID": "LucyTheDove.PF",
   "UpdateKeys": [
@@ -77,6 +77,14 @@
     },
     {
       "UniqueID": "8BitAlien.Lilybrook",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Lavender.LV",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Theoddon.BalanceOverhaul",
       "IsRequired": false
     }
   ]

@@ -1,0 +1,20 @@
+{
+    "Changes": [
+        {
+            "Action": "Include",
+            "FromFile": "code/LocalTokens/Fish/mountain.json",
+            "LocalTokens": {
+                "TargetName": "LV_WindMountainRoad",
+                "AreaId": "<null>"
+            }
+        },
+        {
+            "Action": "Include",
+            "FromFile": "code/LocalTokens/Fish/mountain.json",
+            "LocalTokens": {
+                "TargetName": "LV_WindmillLane",
+                "AreaId": "LVWindmillLane"
+            }
+        }
+    ]
+}

@@ -60,6 +60,31 @@
                         "AddMail Current {{ModId}}_QuestClintPeacockPearlThankYouLetter now"
                     ]
                 },
+                "{{ModId}}_WillyCalartFishLetter_Trigger": {
+                    "Id": "{{ModId}}_WillyCalartFishLetter_Trigger",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_CalartFish, !PLAYER_HAS_MAIL Current {{ModId}}_WillyCalartFishLetter",
+                    "Actions": [
+                        "AddMail Current {{ModId}}_WillyCalartFishLetter now"
+                    ]
+                },
+                "{{ModId}}_WillyOrangeFruitballoonLetter_Trigger": {
+                    "Id": "{{ModId}}_WillyOrangeFruitballoonLetter_Trigger",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HAS_CAUGHT_FISH Current (O){{ModId}}_OrangeFruitballoon, !PLAYER_HAS_MAIL Current {{ModId}}_WillyOrangeFruitballoonLetter",
+                    "Actions": [
+                        "AddMail Current {{ModId}}_WillyOrangeFruitballoonLetter now"
+                    ]
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "When": {
+                "Mail": "Default"
+            },
+            "Entries": {
                 "{{ModId}}_WillySeasonalFishLetter_Trigger": {
                     "Id": "{{ModId}}_WillySeasonalFishLetter_Trigger",
                     "Trigger": "DayStarted",
